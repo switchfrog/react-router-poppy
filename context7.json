@@ -1,0 +1,13 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "react-router-poppy",
+  "description": "Serve Poppy 1.0 discovery and RFC 9728 OAuth metadata from React Router 7 or 8 and Shopify Hydrogen.",
+  "excludeFolders": [".github", "dist", "fixture", "node_modules", "scripts", "tests"],
+  "excludeFiles": ["LICENSE", "index.ts", "package-lock.json"],
+  "rules": [
+    "Compile the handler once at module scope with satisfies PoppyOptions, and never put secrets in PoppyOptions.",
+    "In a Fetch entry or Shopify Hydrogen server.ts, run createPoppyHandler(options)(request) before sessions or storefront context and fall through only on undefined.",
+    "With Framework Mode poppyMiddleware, enable future.v8_middleware and future.v8_passThroughRequests on React Router 7.15+, and omit both future flags on React Router 8.",
+    "Allowlist exact public hosts without https:// or :443, and forward the public Host header intact."
+  ]
+}
