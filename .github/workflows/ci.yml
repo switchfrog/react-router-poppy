@@ -48,7 +48,7 @@ jobs:
         if: matrix.router == 8
         run: |
           rm fixture/react-router.config.ts
-          npm install --ignore-scripts --no-save --legacy-peer-deps react-router@8.5.5 @react-router/dev@8.5.5 vite@8.4.5
+          npm install --ignore-scripts --no-save --legacy-peer-deps react-router@8.5.5 @react-router/dev@8.5.5 vite@8.4.6
       - run: npm run typecheck
       - run: npm test
       - run: npm run check:package
